@@ -4,10 +4,10 @@
 # updates the release URL and SHA256 (Scripts/package-release.sh generates them). Background:
 # https://github.com/jxz345/mimo#first-launch
 cask "mimo" do
-  version "3.2"
-  sha256 "69ffc519c28841c6f54491fb67aa7215f075245b8370eea5a47de9a1231ec694"
+  version "3.3"
+  sha256 "655e451528ab0b23d8ea3d19141f3421de9f7ca6ed384ea5ac25cb812ef0067d"
 
-  url "https://github.com/jxz345/mimo/releases/download/v#{version}-build.15/Mimo-#{version}.zip"
+  url "https://github.com/jxz345/mimo/releases/download/v#{version}-build.16/Mimo-#{version}.zip"
   name "Mimo"
   desc "IPv4 and dual-stack proxy routing and exit-IP monitoring"
   homepage "https://github.com/jxz345/mimo"
@@ -422,6 +422,6 @@ cask "mimo" do
     and restores networking. Shared settings, local credentials and logs remain.
     Mimo bundles its engine; a separately installed mihomo is not required or removed.
     The legacy exit-ip-monitor cask must be uninstalled before installing Mimo.
-    Release notes: https://github.com/jxz345/mimo/releases/tag/v#{version}-build.15
+    Release notes: https://github.com/jxz345/mimo/releases/tag/v#{version}-build.16
   EOS
 end
